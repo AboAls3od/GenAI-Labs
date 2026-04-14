@@ -1,0 +1,14 @@
+A:\Postman\GENAI-Task1\GENAI-Task1\bin\Debug\net10.0\GENAI-Task1.exe
+A:\Postman\GENAI-Task1\GENAI-Task1\bin\Debug\net10.0\GENAI-Task1.deps.json
+A:\Postman\GENAI-Task1\GENAI-Task1\bin\Debug\net10.0\GENAI-Task1.runtimeconfig.json
+A:\Postman\GENAI-Task1\GENAI-Task1\bin\Debug\net10.0\GENAI-Task1.dll
+A:\Postman\GENAI-Task1\GENAI-Task1\bin\Debug\net10.0\GENAI-Task1.pdb
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.GeneratedMSBuildEditorConfig.editorconfig
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.AssemblyInfoInputs.cache
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.AssemblyInfo.cs
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.csproj.CoreCompileInputs.cache
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.dll
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\refint\GENAI-Task1.dll
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.pdb
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\GENAI-Task1.genruntimeconfig.cache
+A:\Postman\GENAI-Task1\GENAI-Task1\obj\Debug\net10.0\ref\GENAI-Task1.dll

@@ -1,0 +1,257 @@
+{
+  "info": {
+    "_postman_id": "3b1e197e-53ff-4f1c-a1c8-cf0a8662c24f",
+    "name": "OpenAI Test Collection",
+    "description": "Test Text Generation, Conversation, Image, and File APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53766801",
+    "_collection_link": "https://go.postman.co/collection/53766801-3b1e197e-53ff-4f1c-a1c8-cf0a8662c24f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Chat Completion",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": \"Explain what is the Design Patterns\" \n}"
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Conversation (Multi-turn)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": [\n    {\"role\": \"user\", \"content\": \"Give Me an Example\"},\n    {\"role\": \"assistant\", \"content\": \"Example of What ca you Specifiy the topic\"},\n    {\"role\": \"user\", \"content\": \"Give ME Example for using OOP\"}\n  ]\n}"
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Conversation with Parameters",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-4.1-nano\",\n  \"input\": \"Give me 3 examples of Solid Priciples\",\n  \"temperature\": 0.7,\n  \"max_output_tokens\": 100\n}"
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Image Understanding (URL)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": [\n    {\n      \"role\": \"user\",\n      \"content\": [\n        {\"type\": \"input_text\", \"text\": \"what is in this image? \"},\n        {\"type\": \"input_image\", \"image_url\": \"https://tse3.mm.bing.net/th/id/OIP.YFmJZ1hmnsbXTGc7zCaiPgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3\"}\n      ]\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "File via URL",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n \"input\": [\n    {\n      \"role\": \"user\",\n      \"content\": [\n        {\n          \"type\": \"input_text\",\n          \"text\": \"What is chapter 1 title?\"\n        },\n        \n        {\n          \"type\": \"input_file\",\n          \"file_url\": \"https://cdn.bookey.app/files/pdf/book/en/you-don't-know-js.pdf\"\n        }\n      ]\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Upload File",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "postman-cloud:///1f13835c-7318-4710-bd95-3b60b02b04d0"
+            },
+            {
+              "key": "purpose",
+              "value": "assistants",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/files",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "files"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "File via OpenAI Storage",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Authorization",
+            "value": "Bearer apikey"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": [\n    {\n      \"role\": \"user\",\n      \"content\": [\n        {\"type\": \"input_file\", \"file_id\": \"file-TT8tiFt2nsyXqKHU71KAju\"},\n        {\"type\": \"input_text\", \"text\": \"Summarize this document\"}\n      ]\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "info": {
+    "_postman_id": "4a2c1a7e-808a-4278-9bb8-d9fb5e6631b6",
+    "name": "FrontAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53766801",
+    "_collection_link": "https://go.postman.co/collection/53766801-4a2c1a7e-808a-4278-9bb8-d9fb5e6631b6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "FirstAPITaskASAskandResponse",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  ",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t \"model\": \"gpt-5-mini\",\n    \"input\": \"Give me an Example\",\n    \"conversation\":\"conv_69de33dc70c0819791af2fb6b757d33c028351c413b27c6c\"\n} ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "One Role API",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  apikey",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t \"model\": \"gpt-5-mini\",\n     \"input\":[\n{\n\n    \"role\":\"user\",\n    \"content\":\"What is C#\"\n}\n\n\n\n     ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Two Role API",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  apikey",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\t \"model\": \"gpt-5-mini\",\n     \"input\":[\n{\n\n    \"role\":\"user\",\n    \"content\":\"What is C#\"\n}\n,\n{\n\n\"role\":\"assistant\",\n    \"content\":\"C# (pronounced “C sharp”) is a modern, object-oriented programming language developed by Microsoft for the .NET platform. It is statically typed and designed for building a wide range of applications: web, desktop, mobile, cloud, games, and more.\\n\\nKey points\\n- Designed by Anders Hejlsberg and first released around 2000 as part of Microsoft’s .NET initiative.\\n- Runs on the Common Language Runtime (CLR): C# code is compiled to Intermediate Language (IL) and executed by the .NET runtime (JIT/AOT).\\n- Cross-platform: modern .NET (formerly .NET Core and now .NET 5/6/7/8+) runs on Windows, macOS, and Linux.\\n- Strong tooling: Visual Studio, Visual Studio Code, and the dotnet CLI.\\n- Interoperable with other .NET languages (VB.NET, F#) and many .NET libraries.\\n\\nNotable language features\\n- Object-oriented features: classes, interfaces, inheritance, properties, events.\\n- Memory management: automatic garbage collection.\\n- Generics, delegates, lambdas, and events.\\n- LINQ (Language Integrated Query) for querying collections.\\n- async/await for asynchronous programming.\\n- Modern additions: pattern matching, records, tuples, nullable reference types, extension methods, and more.\\n\\nCommon uses\\n- Web applications: ASP.NET Core\\n- Desktop GUIs: WinForms, WPF, and cross-platform GUIs via MAUI or third-party frameworks\\n- Mobile apps: Xamarin / .NET MAUI\\n- Game development: Unity uses C# as its primary scripting language\\n- Cloud and microservices: Azure + .NET\\n- Enterprise backend systems and APIs\\n\\nMinimal example (Hello World)\\n```csharp\\nusing System;\\n\\nclass Program\\n{\\n    static void Main()\\n    {\\n        Console.WriteLine(\\\"Hello, C#\\\");\\n    }\\n}\\n```\\n\\nWhere to learn\\n- Microsoft Docs (.NET and C# guides)\\n- Interactive tutorials on dotnet.microsoft.com\\n- Books and online courses (Pluralsight, Udemy, etc.)\\n\\nDo you want a quick walkthrough to set up a development environment or a short tutorial (e.g., classes, LINQ, or async/await)?\"\n\n},\n\n{\n\n    \"role\":\"user\",\n    \"content\":\"give me an example\"\n}\n\n\n\n     ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "conversationChat",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  apikey",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"metadata\": {\"topic\": \"js\"},\n    \"items\": [\n      {\n        \"type\": \"message\",\n        \"role\": \"user\",\n        \"content\": \"Give An Example in real World\"\n      }\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/conversations",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "conversations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "FileChat",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  apikey",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": [\n    {\n      \"role\": \"user\",\n      \"content\": [\n        {\n          \"type\": \"input_text\",\n          \"text\": \"What is chapter 1 title?\"\n        },\n        \n        {\n          \"type\": \"input_file\",\n          \"file_url\": \"https://cdn.bookey.app/files/pdf/book/en/you-don't-know-js.pdf\"\n        }\n      ]\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WeatherAPI",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  apikey",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": \"what is the weather today in aswan? \",\n\"tools\": [{ \"type\": \"web_search_preview\" }]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DollarsTransactions",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disabledSystemHeaders": {}
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer  apikey",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"gpt-5-mini\",\n  \"input\": \"As of today, the approximate exchange rate for USD to Egyptian Pound (EGP) ranges between 45 and 50 EGP per 1 USD in official banks.Rates may vary depending on the bank and market conditions\",\n\"tools\": [{ \"type\": \"web_search_preview\" }]\n}\n\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.openai.com/v1/responses",
+          "protocol": "https",
+          "host": [
+            "api",
+            "openai",
+            "com"
+          ],
+          "path": [
+            "v1",
+            "responses"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
